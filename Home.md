@@ -1,0 +1,4 @@
+#  Introduction of the Group-14
+|SI NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
+|----|---------|------|-------|-----|-----|
+|1.|OMKAR P.ANVEKAR|ELECTRONICS AND COMMUNICATION|PLAYING GAMES,CODING |BELAGAVI||
