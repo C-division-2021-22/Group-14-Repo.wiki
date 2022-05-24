@@ -11,5 +11,10 @@
 |08.|What kind of materials required for machine ?|Light materials like Cardboard, Different types of motors|Function|
 |09.|Will the machine be Portable ?|YES|Function|
 |10.|Will the machine be User-Friendly ?|YES|Function|
+|11.|what are the safety consideration and the basic needs?|the machine should be strong,with proper electric connections|objective|
+|12.|should the machines have conveyer belts?|YES|Function|
+|13.|How much power consumption should the machines intake?|as low as possible|constraint|
+|14.|what size of t-shirts should the machine fold?|t-shirts of adult sizes(small,medium,large etc)|Function|
+|15.|should the machine fold kids t-shirts?|NO|constraint|
 	
 
