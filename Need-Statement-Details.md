@@ -15,6 +15,13 @@
 |12.|should the machines have conveyer belts?|YES|Function|
 |13.|How much power consumption should the machines intake?|as low as possible|Function|
 |14.|what size of t-shirts should the machine fold?|t-shirts of adult sizes(small,medium,large etc)|Function|
+|15.|Should the machine fold kids t-shirts?|No|Constraint|
+|16.|Is the machine safe to use?|Yes|Function|
+|17.|How many folding patterns should be used?|Only one|Constraint|
+|18.|Should a machine be recyclable?|Yes|Objective|
+|19.|What is the duration for folding 1 t-shirt?|Around 30 secs to 1 min|Function|
+|20.|What should be the dimensions of the machine?|2feet x 2feet|Function|
+ 
 |15.|should the machine fold kids t-shirts?|NO|constraint|
 	
 
