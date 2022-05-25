@@ -22,6 +22,6 @@
 |19.|What is the duration for folding 1 t-shirt?|Around 30 secs to 1 min|Function|
 |20.|What should be the dimensions of the machine?|2feet x 2feet|Function|
  
-|15.|should the machine fold kids t-shirts?|NO|constraint|
+
 	
 
