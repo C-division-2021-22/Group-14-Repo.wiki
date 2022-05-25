@@ -1,4 +1,4 @@
-# Question & Answers
+# Question & Answers (Interaction)
 |No.|Questions|Answers|Objective/Function/Constraint|
 |-----|--------|--------|-----|
 |01.|What type of machine do you want ?|A simple Cloth folding Machine.|Objective|
