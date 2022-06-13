@@ -1,6 +1,6 @@
 #  Introduction of the Group-14
 
-## Group Mentor - Prajakta Kadolkar mam
+## Group Mentor - Prajakta Kadolkar Ma'am
 ***
 |SI NO.|NAME|BRANCH|HOBBIES|ADDRESS|PHOTO|
 |----|---------|------|-------|-----|-----|
