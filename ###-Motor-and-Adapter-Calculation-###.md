@@ -1,1 +1,0 @@
-### Motor Adapter Calculation ###
